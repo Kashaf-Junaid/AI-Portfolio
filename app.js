@@ -243,7 +243,7 @@
       desc: 'An AI-powered e-commerce experience that uses RAG to understand product information and help customers discover relevant products through natural language.',
       features: ['RAG pipeline', 'Product knowledge retrieval', 'AI customer assistant', 'Product discovery', 'Semantic search', 'E-commerce integration'],
       tech: 'Python · RAG · LangChain · LLM APIs · Vector Database · React',
-      github: '#', demo: '#'
+      github: '#', demo: 'https://ember-and-luxe.onrender.com/'
     },
     {
       cat: 'rag', tags: ['rag', 'llm'], catLabel: 'Document Intelligence / RAG', title: 'DocVault AI', visual: 'pv-2', visualIcon: 'db',
