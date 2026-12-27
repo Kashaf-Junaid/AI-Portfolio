@@ -239,7 +239,8 @@
   --------------------------------------------------------- */
   const projects = [
     {
-      cat: 'ecommerce', tags: ['ecommerce', 'rag'], catLabel: 'E-commerce AI / RAG', title: 'AI-Powered E-commerce Assistant', visual: 'pv-1', visualIcon: 'store',
+      visual: 'pv-1', visualIcon: 'store', image: 'images/ecommerce.png',
+      cat: 'ecommerce', tags: ['ecommerce', 'rag'], catLabel: 'E-commerce AI / RAG', title: 'AI-Powered E-commerce Assistant', 
       desc: 'An AI-powered e-commerce experience that uses RAG to understand product information and help customers discover relevant products through natural language.',
       features: ['RAG pipeline', 'Product knowledge retrieval', 'AI customer assistant', 'Product discovery', 'Semantic search', 'E-commerce integration'],
       tech: 'Python · RAG · LangChain · LLM APIs · Vector Database · React',
@@ -283,7 +284,7 @@
       const card = document.createElement('div');
       card.className = `project-card reveal reveal-delay-${(i % 4) + 1}`;
       card.innerHTML = `
-        <div class="project-visual ${p.visual}">${icon(p.visualIcon, 'mono-icon')}</div>
+        <div class="project-visual ${p.visual}">${p.image ? `<img src="${p.image}" alt="${p.title} screenshot" loading="lazy">` : icon(p.visualIcon, 'mono-icon')}</div>
         <div class="project-content">
           <span class="cat">${p.catLabel}</span>
           <h3>${p.title}</h3>
