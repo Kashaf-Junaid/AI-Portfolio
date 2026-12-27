@@ -312,9 +312,10 @@ header.scrolled{padding:14px 0;background:rgba(11,15,25,.75);backdrop-filter:blu
   padding:24px;min-height:200px;overflow:hidden;
 }
 .project-visual img{
-  position:relative;width:100%;height:auto;
-  object-fit:contain;border-radius:10px;
-  border:1px solid rgba(255,255,255,.14);
+  position:absolute;top:24px;left:24px;
+  width:calc(100% - 48px);height:calc(100% - 48px);
+  object-fit:cover;object-position:left top;
+  border-radius:10px;border:1px solid rgba(255,255,255,.14);
   z-index:2;display:block;
 }
 .project-visual .mono-icon{width:54px;height:54px;color:rgba(220,238,255,.8);position:relative;z-index:2;}
